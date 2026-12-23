@@ -1,4 +1,4 @@
-const C="money-v2",F=["./","index.html","data.js","charts.js","app.js","manifest.json","icon-192.png","icon-512.png"];
+const C="money-v3",F=["./","index.html","data.js","charts.js","app.js","manifest.json","money-icon-192.png","money-icon-512.png","money-icon-maskable.png","money-icon-apple.png"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(u=>new Request(u,{cache:"reload"})))).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith("money-")&&n!==C).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 // network first, cache when offline
