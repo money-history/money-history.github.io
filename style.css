@@ -14,3 +14,11 @@
 img.era-symbol{width:58px;height:62px;object-fit:contain;mix-blend-mode:lighten}
 @media(max-width:700px){#historyChart .chart-axis{font-size:14px!important}#historyChart{min-width:0!important;width:100%;height:auto}}
 .era-card img.era-symbol{margin-right:14px}
+
+#view-timeline .page-intro p:not(.eyebrow),.timeline-tools,#eventDetail{display:none!important}
+.timeline-layout{display:block!important}
+.timeline-item{width:100%}
+.inline-detail{display:block;margin:8px 0 16px;padding:16px}
+.why-gold{padding:16px;margin:0 0 16px}.why-gold summary{cursor:pointer;font-weight:700}
+.timeline-item.selected .event-chevron{display:inline-block;transform:rotate(90deg)}
+.live-gold{margin:8px 16px;color:#f0d48a;text-align:center}.live-gold a{color:inherit}
